@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <!-- Room background -->
+  <rect width="800" height="600" fill="#f0ece4"/>
+  <!-- Floor -->
+  <rect x="0" y="440" width="800" height="160" fill="#c8b89a"/>
+  <!-- Wall shadow -->
+  <rect x="0" y="430" width="800" height="15" fill="#b0a08a" opacity="0.4"/>
+
+  <!-- Dresser body -->
+  <rect x="180" y="180" width="440" height="280" rx="4" fill="#f5f0e8" stroke="#d4c9b0" stroke-width="2"/>
+  <!-- Dresser top surface -->
+  <rect x="172" y="170" width="456" height="18" rx="3" fill="#e8e0d0" stroke="#cfc5b0" stroke-width="1.5"/>
+
+  <!-- Top row drawers (2 drawers) -->
+  <rect x="196" y="200" width="188" height="70" rx="3" fill="#ede8de" stroke="#cfc5b0" stroke-width="1.5"/>
+  <rect x="416" y="200" width="188" height="70" rx="3" fill="#ede8de" stroke="#cfc5b0" stroke-width="1.5"/>
+
+  <!-- Middle row drawers (2 drawers) -->
+  <rect x="196" y="282" width="188" height="70" rx="3" fill="#ede8de" stroke="#cfc5b0" stroke-width="1.5"/>
+  <rect x="416" y="282" width="188" height="70" rx="3" fill="#ede8de" stroke="#cfc5b0" stroke-width="1.5"/>
+
+  <!-- Bottom row drawer (full width) -->
+  <rect x="196" y="364" width="408" height="74" rx="3" fill="#ede8de" stroke="#cfc5b0" stroke-width="1.5"/>
+
+  <!-- Drawer handles top row -->
+  <rect x="272" y="231" width="36" height="8" rx="4" fill="#b0a898"/>
+  <rect x="492" y="231" width="36" height="8" rx="4" fill="#b0a898"/>
+
+  <!-- Drawer handles middle row -->
+  <rect x="272" y="313" width="36" height="8" rx="4" fill="#b0a898"/>
+  <rect x="492" y="313" width="36" height="8" rx="4" fill="#b0a898"/>
+
+  <!-- Drawer handle bottom -->
+  <rect x="382" y="397" width="36" height="8" rx="4" fill="#b0a898"/>
+
+  <!-- Dresser legs -->
+  <rect x="200" y="456" width="22" height="18" rx="2" fill="#d4c9b0"/>
+  <rect x="578" y="456" width="22" height="18" rx="2" fill="#d4c9b0"/>
+
+  <!-- Dresser shadow -->
+  <ellipse cx="400" cy="466" rx="200" ry="8" fill="#00000022"/>
+
+  <!-- Items on top of dresser -->
+  <!-- Small lamp -->
+  <rect x="560" y="138" width="8" height="32" fill="#bbb"/>
+  <ellipse cx="564" cy="136" rx="22" ry="14" fill="#fffde0" stroke="#ccc" stroke-width="1"/>
+  <!-- Plant pot -->
+  <rect x="220" y="148" width="30" height="22" rx="3" fill="#c06030"/>
+  <ellipse cx="235" cy="148" rx="16" ry="8" fill="#4a9a4a"/>
+  <ellipse cx="228" cy="142" rx="10" ry="7" fill="#3a8a3a"/>
+  <ellipse cx="242" cy="143" rx="9" ry="6" fill="#55aa55"/>
+
+  <!-- IKEA label hint text -->
+  <text x="400" y="560" font-family="Arial, sans-serif" font-size="18" fill="#8a7a6a" text-anchor="middle" opacity="0.7">White 6-drawer dresser</text>
+</svg>
